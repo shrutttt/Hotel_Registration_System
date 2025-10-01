@@ -1,0 +1,129 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url("./assets/bg_image.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+}
+
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  background-color: rgba(0, 0, 0, 0.5); 
+  
+  
+}
+
+header h1
+{
+  color: #ebcdcd;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 30px;  
+}
+
+.logo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+
+main {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: rgba(222, 184, 135, 0.9); 
+  color: #2c2c2c;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+h1, h2 {
+  margin-bottom: 15px;
+  color:rgb(75, 71, 71);
+  text-align: center;
+  font-weight: 600;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.3s ease;
+  background-color: #f4dbc5;  
+  border: 1px solid #b68b5f;
+  color: #333;
+}
+
+
+
+
+
+input:focus, select:focus {
+  border-color: #ae6b49;
+  background-color: #fff3e6;
+  box-shadow: 0 0 6px rgba(174, 107, 73, 0.6);
+}
+
+button {
+  width: 100%;
+  background-color: #dd6022;
+  color: #272525;
+  padding: 12px;
+  border: none;
+  margin-top: 12px;
+  gap: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #df9c3d;
+}
+
+
+#suggestion {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #555;
+}
+
+.reservations-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.reservations-list li {
+  background-color: #dd6022;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  transition: transform 0.2s;
+}
+
+.reservations-list li:hover {
+  transform: translateY(-2px);
+  background-color:#df9c3d;
+}

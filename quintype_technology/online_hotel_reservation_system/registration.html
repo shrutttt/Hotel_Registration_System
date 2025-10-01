@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sultan Kaboos Hotel Reservation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header">
+    <img src="./assets/logo.jpg" alt="Hotel Logo" class="logo">
+    <h1>Biryani by Sultan Kaboos</h1>
+    
+  </header>
+
+  <main>
+    <section class="reservation-box">
+      <h2>Table Reservation</h2>
+      <form id="reservationForm">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" required>
+
+        <label for="date">Select Date:</label>
+        <input type="date" id="date" required>
+
+        <label for="time">Select Time (6 PM - 10 PM):</label>
+        <input type="time" id="time" min="18:00" max="22:00" required>
+
+        <label for="guests">Number of Guests:</label>
+        <input type="number" id="guests" min="1" max="12" required>
+
+        <label for="food">Food Preference:</label>
+        <select id="food" required>
+          <option value="">--Select--</option>
+          <option value="Veg">Veg</option>
+          <option value="Non-Veg">Non-Veg</option>
+        </select>
+
+        <button type="button" id="checkBtn">Check Availability</button>
+        <button type="button" id="bookBtn" disabled>Confirm Booking</button>
+      </form>
+      <p id="suggestion"></p>
+    </section>
+
+    <section class="reservations-list">
+      <h2>Confirmed Reservations</h2>
+      <ul id="reservationList"></ul>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
